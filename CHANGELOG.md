@@ -29,6 +29,9 @@
 ### Fixed
 - **Before** In the in-game Options' Mods tab, a mod's settings showed their leftmost value after every start, though the mod used the saved one.
 - **Now** The Mods tab shows the saved values.
+- **Before** On game 3.0.0 above 60 FPS, the player moved at about 60 Hz and left trails or ghost images (#1012).
+- **Now** On 3.0.0 too, movement uses elapsed time every frame above 60 FPS, as on 2.0.1a.
+- **Still not** The worker fixes for object updates and loading messages are still 2.0.1a only. Needs Set up again (new hook site; saves and shaders are kept, no shader is rebuilt).
 ## 0.25.6 (build C: Charybdis Hotfix a6)
 
 **Link Play now supports game update 3.0.0.** Play together again, on the same network or over the internet.

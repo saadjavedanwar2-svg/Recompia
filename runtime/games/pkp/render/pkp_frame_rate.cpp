@@ -131,8 +131,8 @@ int hook_frame_multiplier(::Ctx* c, uint64_t, void*) {
     return 0;
 }
 
-// On 2.0.1a, 0x249780 accumulates frame time at +0x92d2c. The movement and collision tick (0x249960) consumes the entire sum
-// only when it exceeds 1/120 s. Around 120 fps a slightly early frame repeats the player transform, then the next
+// 0x2667a0 (2.0.1a 0x249780) accumulates frame time at +0x9646c (2.0.1a +0x92d2c). The movement and collision tick 0x266980
+// (2.0.1a 0x249960) consumes the entire sum only when it exceeds 1/120 s. Around 120 fps a slightly early frame repeats the player transform, then the next
 // applies two steps together. Lower only the comparison threshold before fmov s0, w8. The tick still receives
 // the measured interval in s8, clears its own accumulator and skips paused frames (dt == 0).
 int hook_movement_threshold(::Ctx* c, uint64_t, void*) {

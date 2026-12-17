@@ -40,7 +40,9 @@ constexpr uint64_t kCamStick = M(0x8d6b0);                                     /
 constexpr uint64_t kCamField = M(0x8d650);                                     // mid: x19 camera, the update past its scene check, before the turn gate
 constexpr uint64_t kFollowGate = M(0x266868);                                  // mid: w0 bit 0 = run the follow placement (0x783c0) this frame
 constexpr uint64_t kViewsGlobal = M(0x36e3dc8);                                // object whose byte +562 says two views (split screen)
-constexpr uint64_t kMovementThreshold201 = 0x24999c;  // 2.0.1a only, w8 minimum elapsed time before the comparison
+// mid: the movement and collision tick (3.0.0 0x266980, 2.0.1a 0x249960) at its `fmov s0, w8`: w8 = 1/120, the minimum accumulated time
+// (s8) before the tick runs. V300 because the generated 2.0.1a table has no pair for it (same shift as kFollowGate, 0x1d020)
+constexpr uint64_t kMovementThreshold = V300(0x2669bcull, 0x24999cull);
 using layout::kSaveRoot;
 constexpr int kFullLevel = 30;
 constexpr int kTableW = 1920, kTableH = 1080;
