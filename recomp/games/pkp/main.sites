@@ -660,6 +660,10 @@ entryhook 0x7100f659d4
 entryhook 0x710110bf90
 entryhook 0x7100f64ad0
 entryhook 0x710110868c
+#   Bigger bag (pkp_inf_bag.cpp, [pkp] infinite_bag): the max stack getter (no arguments, x0 the u16 max stack of every item) and
+#   the bag capacity getter (no arguments, x0 the u8 bag slots unlocked); the hook answers x0 and the getter is skipped
+entryhook 0x71002d1e0c
+entryhook 0x7100317ac8
 #   Crafting search (pkp_craft.cpp, [pkp] craft_search): the crafting screen's per-frame virtual (x0 = the screen, UI class 0xe3): Y or a click
 #   on the Search key guide asks for a word on the game's keyboard and refills the recipe grid; its open virtual (x0 = the screen: the search
 #   ends when the screen opens); in the grid fill 0x7100ef0b80, after the recipe ids come from 0x7100e634e0 (u16 ids at [sp + 8], count at

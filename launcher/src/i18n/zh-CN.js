@@ -745,6 +745,10 @@ export default {
   'The drive is full ({1}). Free some space, or move the game folder to a bigger drive.': '驱动器已满（{1}）。请释放一些空间，或将游戏文件夹移到更大的驱动器。',
   'Setup cannot write in this folder ({1}). Check that the folder is not read-only, or move the game folder somewhere like C:\\Games.': '设置无法写入此文件夹（{1}）。请检查该文件夹不是只读的，或将游戏文件夹移到类似 C:\\Games 的位置。',
   'Added "{1}" to Steam for 1 account. Start Steam again to see it, with its artwork.': '已为 1 个账户将“{1}”添加到 Steam。重新启动 Steam 即可看到它及其插图。',
+  'Bigger bag': '更大的背包',
+  'Most items per stack': '每堆最多数量',
+  'All bag slots open': '开放全部背包格子',
+  'Bag stacks hold more of one item, up to 255, and all 120 bag slots can be open. Off during Link Play. Your bag upgrades stay saved. Back up your save first.': '背包中每堆同一物品最多可放 255 个，并可开放全部 120 个背包格子。连线游玩时关闭。已购买的背包扩充仍会保存。请先备份存档。',
   'Item editor (experimental)': '物品编辑器（实验性）',
   'Adds an Items tab to the game\'s Settings screen where you change how many of an item in your bag you hold. Off during Link Play. Back up your save first.': '在游戏的设置界面中添加“Items”标签页，可更改背包中某个物品的持有数量。Link Play 期间不可用。请先备份存档。',
 

@@ -745,6 +745,10 @@ export default {
   'The drive is full ({1}). Free some space, or move the game folder to a bigger drive.': 'Le lecteur est plein ({1}). Libérez de l\'espace, ou déplacez le dossier du jeu vers un plus grand lecteur.',
   'Setup cannot write in this folder ({1}). Check that the folder is not read-only, or move the game folder somewhere like C:\\Games.': 'L\'installation ne peut pas écrire dans ce dossier ({1}). Vérifiez que le dossier n\'est pas en lecture seule, ou déplacez le dossier du jeu vers un endroit comme C:\\Games.',
   'Added "{1}" to Steam for 1 account. Start Steam again to see it, with its artwork.': '« {1} » a été ajouté à Steam pour 1 compte. Relancez Steam pour le voir, avec son illustration.',
+  'Bigger bag': 'Sac plus grand',
+  'Most items per stack': 'Maximum par pile',
+  'All bag slots open': 'Tous les emplacements du sac ouverts',
+  'Bag stacks hold more of one item, up to 255, and all 120 bag slots can be open. Off during Link Play. Your bag upgrades stay saved. Back up your save first.': 'Les piles du sac contiennent plus d\'un même objet, jusqu\'à 255, et les 120 emplacements du sac peuvent être ouverts. Désactivé pendant Link Play. Tes agrandissements du sac restent sauvegardés. Sauvegarde ta partie avant.',
   'Item editor (experimental)': 'Éditeur d\'objets (expérimental)',
   'Adds an Items tab to the game\'s Settings screen where you change how many of an item in your bag you hold. Off during Link Play. Back up your save first.': 'Ajoute un onglet « Items » à l\'écran des paramètres du jeu, où vous changez le nombre d\'exemplaires d\'un objet de votre sac. Désactivé pendant Link Play. Sauvegardez d\'abord votre partie.',
 

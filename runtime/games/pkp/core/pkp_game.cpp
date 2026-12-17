@@ -7,6 +7,7 @@
 #include "input/pkp_touch.h"
 #include "ui/pkp_craft.h"
 #include "ui/pkp_cross_guide.h"
+#include "ui/pkp_inf_bag.h"
 #include "ui/pkp_item_edit.h"
 #include "core/pkp_feature.h"
 #include "input/pkp_jump.h"
@@ -135,7 +136,7 @@ constexpr Entry kEntries[] = {
     port(&kShoulderCameraFeature),
     mod(&kJumpFeature, JumpMomentum), mod(&kAimFeature, CameraAim), port(&kAimDebugFeature), port(&kTouchFeature), mod(&kTitleFeature, TitleQuit), mod(&kSortFeature, InventorySort),
     mod(&kBoxTabsFeature, BoxTabs),   // shares Sort's screen frame; both hooks let the game frame run
-    mod(&kCraftFeature, CraftSearch), mod(&kItemEditFeature, ItemEditor), mod(&kSaveNowFeature, SaveNow),
+    mod(&kCraftFeature, CraftSearch), mod(&kItemEditFeature, ItemEditor), mod(&kInfBagFeature, InfiniteBag), mod(&kSaveNowFeature, SaveNow),
     port(&key_guide::kKeyGuideFeature),
     port(&kOptionsFeature),
     port(&kPlayTimeFeature),

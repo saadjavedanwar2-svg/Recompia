@@ -22,7 +22,6 @@ constexpr uint64_t kWriteBack = M(0x110cfe4);    // (screen, 1 write back / 0 dr
 constexpr uint64_t kEndHold = M(0x110cb04);      // (screen, 0): hides the held item, clears it, writes back (a no-op with no copies), state 1
 constexpr uint64_t kStagedSet = M(0xf628fc);    // (player, item*, kind, slot, type, id): puts the item into a slot of a temp copy
 constexpr uint64_t kStagedTake = M(0xf631c8);   // (player, item*, kind, slot, type, id): takes the item's count out of a slot of a temp copy
-constexpr uint64_t kBagCapacity = M(0x317ac8);  // () -> u8: the bag slots unlocked
 constexpr uint64_t kPlayerHelper = 0x30, kType = 0x148, kId = 0x154, kState = 0x160, kFlags = 0x1a0;
 constexpr uint32_t kOwnsCopies = 1u << 5;    // +0x1a0: the screen took the temp copies
 constexpr uint8_t kHolding = 3, kHoldingPart = 4;
@@ -85,7 +84,7 @@ Parked park(::Ctx* c, uint64_t base, uint64_t screen) {
     if (id - 1 >= kMaxItemId || count == 0 || count > 0xff) return p;
     p.count = static_cast<uint8_t>(count);
     // A free slot the player has unlocked, in the bag copy (the bag panel's own slot numbers).
-    const uint32_t usable = std::min<uint32_t>(call(c, base + kBagCapacity, 0) & 0xff, layout::kBagSlots);
+    const uint32_t usable = std::min<uint32_t>(call(c, base + layout::kBagCapacity, 0) & 0xff, layout::kBagSlots);
     bool found = false;
     for (uint32_t s = 0; s < usable && !found; ++s) {
         const uint64_t slot = bag_slot(base, p.player, s);

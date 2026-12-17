@@ -185,6 +185,7 @@ if(TARGET nxrt_gfx)
         "${_pkp}/ui/pkp_touch_map_entries.cpp"
         "${_pkp}/ui/pkp_touch_map_prompts.cpp"
         "${_pkp}/ui/pkp_item_edit.cpp"
+        "${_pkp}/ui/pkp_inf_bag.cpp"
         "${_pkp}/ui/pkp_time.cpp")
     if(NXRT_TESTTOOLS)
         target_sources(nxrt_game_pkp PRIVATE

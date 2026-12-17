@@ -480,6 +480,9 @@ constexpr Row kInventory[] = {
     key_row("Storage box tabs", "Extra pages in storage boxes; L or R switches them. About the first 22 boxes (big boxes: 42) get every page. Off in Link Play.", Key::BoxTabs),
     key_row("Pages per storage box", "Pages per storage box, 2 to 12 (20 slots each). A page that holds items stays shown if you lower this.", Key::BoxTabPages, 1, "%.0f"),
     key_row("Tabs per big storage box", "Tabs of 60 slots per big storage box, 1 to 6 (6: 360 slots). A tab that holds items stays shown if you lower this.", Key::BigBoxTabs, 1, "%.0f"),
+    key_row("Bigger bag", "Stacks in the bag hold more and all 120 bag slots are open. Off in Link Play. Your bag upgrades stay saved.", Key::InfiniteBag),
+    key_row("Most items per stack", "The most items of one kind a bag stack holds, up to 255. Off is the game's own.", Key::BagMaxStack, 5, "%.0f", 1, "Off"),
+    key_row("All bag slots open", "All 120 bag slots are open without buying the bag upgrades.", Key::BagAllSlots),
 };
 // clang-format on
 

@@ -745,6 +745,10 @@ export default {
   'Setup cannot write in this folder ({1}). Check that the folder is not read-only, or move the game folder somewhere like C:\\Games.': 'La configuración no puede escribir en esta carpeta ({1}). Comprueba que la carpeta no sea de solo lectura o mueve la carpeta del juego a algún sitio como C:\\Games.',
   'Added "{1}" to Steam for {2} accounts. Start Steam again to see it, with its artwork.': 'Se añadió «{1}» a Steam para {2} cuentas. Vuelve a abrir Steam para verlo, con su ilustración.',
   'Added "{1}" to Steam for 1 account. Start Steam again to see it, with its artwork.': 'Se añadió «{1}» a Steam para 1 cuenta. Vuelve a abrir Steam para verlo, con su ilustración.',
+  'Bigger bag': 'Bolsa más grande',
+  'Most items per stack': 'Máximo por montón',
+  'All bag slots open': 'Todas las casillas de la bolsa abiertas',
+  'Bag stacks hold more of one item, up to 255, and all 120 bag slots can be open. Off during Link Play. Your bag upgrades stay saved. Back up your save first.': 'Los montones de la bolsa admiten más de un objeto, hasta 255, y las 120 casillas de la bolsa pueden estar abiertas. Desactivado durante Link Play. Tus ampliaciones de la bolsa se conservan. Haz antes una copia de tu partida.',
   'Item editor (experimental)': 'Editor de objetos (experimental)',
   'Adds an Items tab to the game\'s Settings screen where you change how many of an item in your bag you hold. Off during Link Play. Back up your save first.': 'Añade una pestaña «Items» a la pantalla de ajustes del juego donde cambias cuántas unidades tienes de un objeto de tu bolsa. Desactivado durante Link Play. Haz antes una copia de seguridad de tu partida.',
 

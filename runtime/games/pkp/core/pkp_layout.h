@@ -279,6 +279,7 @@ constexpr uint64_t kFrameUpdate = M(0x2123084);
 constexpr uint64_t kOnline = M(0x39f44);     // () -> bit 0: Link Play session
 constexpr uint64_t kIsOnline = M(0x20f10);        // () -> bit 0: a Link Play session is open, host and visitor alike (kOnline is the visitor's bit only)
 constexpr uint64_t kMaxStack = M(0x2d1e0c);       // () -> the max stack (u16), one value for every item
+constexpr uint64_t kBagCapacity = M(0x317ac8);    // () -> u8: the bag slots unlocked (1..kBagSlots; the saved bag upgrades)
 constexpr uint64_t kNameOf = M(0xb14f9c);         // (name id, form) -> UTF-8 name in the game's language
 constexpr uint64_t kLayoutOf = M(0x9d5abc);       // (source) -> layout
 constexpr uint64_t kChildOf = M(0xb51f6c);        // (children (screen + 0x48), element id, u16* class) -> child widget

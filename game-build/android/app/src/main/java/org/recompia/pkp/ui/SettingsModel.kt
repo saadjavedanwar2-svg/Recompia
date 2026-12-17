@@ -46,10 +46,14 @@ object SettingsModel {
         "craft_search" to R.string.ui_mod_craft_search,
         "save_now" to R.string.ui_mod_save_now,
         "item_editor" to R.string.ui_mod_item_editor,
+        "infinite_bag" to R.string.ui_mod_infinite_bag,
+        "bag_max_stack" to R.string.ui_mod_bag_max_stack,
+        "bag_all_slots" to R.string.ui_mod_bag_all_slots,
     )
     private val GAMEPLAY_NOTES = mapOf(
         "camera_aim" to R.string.ui_mod_camera_aim_note,
         "item_editor" to R.string.ui_mod_item_editor_note,
+        "infinite_bag" to R.string.ui_mod_infinite_bag_note,
         "box_tabs" to R.string.ui_mod_big_box_tabs_note,
     )
 

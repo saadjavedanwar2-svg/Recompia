@@ -285,6 +285,39 @@
       "help": "Adds an Items tab to the game's Settings screen. Off during Link Play. Back up your save first.",
       "choices": [{ "label": "Off", "set": { "pkp/item_editor": "0" } }, { "label": "On", "set": { "pkp/item_editor": "1" } }],
       "defaults": { "pkp/item_editor": "0" }
+    },
+    {
+      "id": "infinite_bag",
+      "label": "Bigger bag",
+      "group": "Gameplay",
+      "in": "game",
+      "help": "Bag stacks hold more of one item, up to 255, and all 120 bag slots can be open. Off during Link Play. Your bag upgrades stay saved. Back up your save first.",
+      "choices": [{ "label": "Off", "set": { "pkp/infinite_bag": "0" } }, { "label": "On", "set": { "pkp/infinite_bag": "1" } }],
+      "defaults": { "pkp/infinite_bag": "1" }
+    },
+    {
+      "id": "bag_max_stack",
+      "label": "Most items per stack",
+      "group": "Gameplay",
+      "in": "game",
+      "when": { "pkp/infinite_bag": "1" },
+      "choices": [
+        { "label": "Off", "set": { "pkp/bag_max_stack": "0" } },
+        { "label": "99", "set": { "pkp/bag_max_stack": "99" } },
+        { "label": "150", "set": { "pkp/bag_max_stack": "150" } },
+        { "label": "200", "set": { "pkp/bag_max_stack": "200" } },
+        { "label": "255", "set": { "pkp/bag_max_stack": "255" } }
+      ],
+      "defaults": { "pkp/bag_max_stack": "255" }
+    },
+    {
+      "id": "bag_all_slots",
+      "label": "All bag slots open",
+      "group": "Gameplay",
+      "in": "game",
+      "when": { "pkp/infinite_bag": "1" },
+      "choices": [{ "label": "Off", "set": { "pkp/bag_all_slots": "0" } }, { "label": "On", "set": { "pkp/bag_all_slots": "1" } }],
+      "defaults": { "pkp/bag_all_slots": "1" }
     }
   ],
   "system": {

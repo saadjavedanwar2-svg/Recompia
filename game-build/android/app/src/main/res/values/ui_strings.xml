@@ -263,8 +263,12 @@
     <string name="ui_mod_craft_search">Search in the crafting screen</string>
     <string name="ui_mod_save_now">Save button in the pause menu</string>
     <string name="ui_mod_item_editor">Item editor (experimental)</string>
+    <string name="ui_mod_infinite_bag">Bigger bag</string>
+    <string name="ui_mod_bag_max_stack">Most items per stack</string>
+    <string name="ui_mod_bag_all_slots">All bag slots open</string>
     <string name="ui_mod_camera_aim_note">Abilities and tools aim where the camera looks instead of where your character faces, and your character turns to the target when the ability starts.</string>
     <string name="ui_mod_item_editor_note">Adds an Items tab to the game’s Settings screen where you change how many of an item in your bag you hold. Off during Link Play. Back up your save first.</string>
+    <string name="ui_mod_infinite_bag_note">Bag stacks hold more of one item, up to 255, and all 120 bag slots can be open. Off during Link Play. Your bag upgrades stay saved. Back up your save first.</string>
     <string name="ui_mod_big_box_tabs_note">Each tab has 3 pages (60 slots) and uses one of the island’s 256 big box spots. At 6 tabs (360 slots), about the first 42 big boxes placed get every tab. Later boxes get fewer or none. At 1, only the box itself is enabled. Tabs with items stay available if you lower the limit. Extra tabs are off during Link Play. Items stay saved.</string>
     <string name="ui_step_name_shaders">Shaders</string>
     <string name="ui_do_later">Do this later</string>

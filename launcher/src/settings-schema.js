@@ -348,6 +348,15 @@ const GAMEPLAY = {
   },
   craft_search: { label: t('Search in the crafting screen') },
   save_now: { label: t('Save button in the pause menu') },
+  infinite_bag: {
+    label: t('Bigger bag'),
+    after: [{ id: 'infinite_bag_note', type: 'note', when: isOn('infinite_bag'), note: () => ({ text: t('Bag stacks hold more of one item, up to 255, and all 120 bag slots can be open. Off during Link Play. Your bag upgrades stay saved. Back up your save first.') }) }],
+  },
+  bag_max_stack: {
+    label: t('Most items per stack'),
+    options: () => [0, 99, 150, 200, 255].map((n) => ({ value: String(n), label: n === 0 ? t('Off') : num(n) })),
+  },
+  bag_all_slots: { label: t('All bag slots open') },
   item_editor: {
     label: t('Item editor (experimental)'),
     after: [{ id: 'item_editor_note', type: 'note', when: isOn('item_editor'), note: () => ({ text: t('Adds an Items tab to the game\'s Settings screen where you change how many of an item in your bag you hold. Off during Link Play. Back up your save first.') }) }],
